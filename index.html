@@ -5,77 +5,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>NexusFlow AI - Project Management</title>
-    <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <style>
-      :root {
-        --bg-background: #f1f5f9; /* Slate 100 */
-        --bg-surface: #ffffff;    /* White */
-        --text-main: #0f172a;     /* Slate 950 */
-        --text-secondary: #64748b; /* Slate 500 */
-        --border-color: #e2e8f0;  /* Slate 200 */
-      }
-
-      .dark {
-        --bg-background: #0f172a; /* Slate 950 */
-        --bg-surface: #1e293b;    /* Slate 800 */
-        --text-main: #f1f5f9;     /* Slate 100 */
-        --text-secondary: #94a3b8; /* Slate 400 */
-        --border-color: #334155;  /* Slate 700 */
-      }
-
-      body {
-        font-family: 'Inter', sans-serif;
-        background-color: var(--bg-background);
-        color: var(--text-main);
-      }
-      
-      /* Custom Scrollbar */
-      ::-webkit-scrollbar {
-        width: 8px;
-        height: 8px;
-      }
-      ::-webkit-scrollbar-track {
-        background: transparent; 
-      }
-      ::-webkit-scrollbar-thumb {
-        background: #cbd5e1; 
-        border-radius: 4px;
-      }
-      .dark ::-webkit-scrollbar-thumb {
-        background: #475569; 
-      }
-      ::-webkit-scrollbar-thumb:hover {
-        background: #94a3b8; 
-      }
-      .dark ::-webkit-scrollbar-thumb:hover {
-        background: #64748b; 
-      }
-    </style>
-    <script>
-      tailwind.config = {
-        darkMode: 'class',
-        theme: {
-          extend: {
-            colors: {
-              background: 'var(--bg-background)',
-              surface: 'var(--bg-surface)',
-              primary: '#6366f1',    // indigo-500
-              secondary: '#64748b',  // slate-500
-              accent: '#38bdf8',     // sky-400
-              txt: {
-                main: 'var(--text-main)',
-                sec: 'var(--text-secondary)'
-              }
-            },
-            borderColor: {
-              DEFAULT: 'var(--border-color)',
-              border: 'var(--border-color)'
-            }
-          }
-        }
-      }
-    </script>
   <script type="importmap">
 {
   "imports": {
@@ -92,5 +22,6 @@
 </head>
   <body class="bg-background text-txt-main overflow-hidden h-screen w-screen transition-colors duration-200">
     <div id="root" class="h-full w-full"></div>
+    <script type="module" src="/index.tsx"></script>
   </body>
 </html>
